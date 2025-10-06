@@ -1,11 +1,4 @@
-/**
- * 
- * DOm
- * use js/ts to interact with HTMl documents
- * 
- * a scenario: you want to create a new movie 
- * 
- */
+ 
 
 document.addEventListener('DOMContentLoaded', function() {
     const list = document.querySelector("#movie-list ul");
